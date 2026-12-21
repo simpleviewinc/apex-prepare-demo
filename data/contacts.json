@@ -420,12 +420,12 @@
 			"phones": {
 				"docs": [
 					{
-						"phone_number": "+524037620295",
+						"phone_number": "+525551234567",
 						"is_primary": true,
 						"phone_type_id": "fax"
 					},
 					{
-						"phone_number": "+524037698120",
+						"phone_number": "+528001234567",
 						"is_primary": false,
 						"phone_type_id": "toll_free"
 					}
